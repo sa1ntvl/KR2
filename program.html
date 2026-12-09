@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Образовательная программа</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top_of_page">
+    <header>
+        <div class="container justify-content-center">
+            <nav class="nav nav-pills justify-content-center" aria-label="Главная навигация">
+                <a class="nav-link" href="index.html">Главная страница</a>
+                <a class="nav-link" href="shop.html">Магазин</a>
+                <a class="nav-link" href="form.html">Форма</a>
+                <a class="nav-link active" aria-current="page" href="program.html">Образовательная программа</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container py-4">
+        <h1 id="program-title">Я и моя образовательная программа</h1>
+        <nav class="mb-4" aria-label="Разделы образовательной программы">
+            <a class="me-3" href="#about-program">О программе</a>
+            <a href="#program-people">Студент, руководитель и менеджер</a>
+        </nav>
+        <p id="program-message" role="status">Загрузка информации…</p>
+
+        <section id="about-program">
+            <h2 class="h4">О программе</h2>
+            <p id="program-description"></p>
+            <p id="program-details"></p>
+            <a id="programUrl" target="_blank" rel="noopener noreferrer" hidden>Сайт образовательной программы</a>
+        </section>
+
+        <section class="mt-4" id="program-people">
+            <h2 class="h4 mb-3">Студент, руководитель и менеджер</h2>
+            <div id="people-list" class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4"></div>
+        </section>
+    </main>
+
+    <footer class="border-top py-3">
+        <div class="container">
+            <p class="mb-1">Федорова Диана · Учебный проект об играх</p>
+            <a href="#top_of_page">К началу страницы</a>
+        </div>
+    </footer>
+    <script src="js/program.js" defer></script>
+</body>
+</html>

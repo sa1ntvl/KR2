@@ -1,0 +1,130 @@
+[
+    {
+        "id": "1",
+        "title": "Spirit City: Lofi Sessions",
+        "vendor_code": "",
+        "description": "Создай уютную комнату, слушай спокойную музыку и собирай милых духов во время учёбы или отдыха.",
+        "price": 100,
+        "img": "./images/Spirit City.jpg"
+    },
+    {
+        "id": "2",
+        "title": "BOMBANANA!",
+        "vendor_code": "",
+        "description": "Обезвреживай бомбы вместе с друзьями: у каждого есть лишь часть подсказок, а время уже идёт.",
+        "price": 100,
+        "img": "./images/BOMBANANA.jpg"
+    }, 
+    {
+        "id": "3",
+        "title": "Slime Rancher 2",
+        "vendor_code": "",
+        "description": "Исследуй красочный остров, собирай новых слаймов и развивай свою необычную ферму.",
+        "price": 100,
+        "img": "./images/slime rancher 2.jpg"
+    },
+    {
+        "id": "4",
+        "title": "Slime Rancher",
+        "vendor_code": "",
+        "description": "Выращивай корм, заботься о забавных слаймах и исследуй далёкую планету в поисках приключений.",
+        "price": 100,
+        "img": "./images/Slime Rancher.jpg"
+    },
+    {
+        "id": "5",
+        "title": "Cat Mail Co.",
+        "vendor_code": "",
+        "description": "Управляй уютной кошачьей почтой: сортируй посылки, помогай жителям и раскрывай тайны острова.",
+        "price": 100,
+        "img": "./images/cat mail.jpg"
+    },
+    {
+        "id": "6",
+        "title": "Red Dead Redemption 2",
+        "vendor_code": "",
+        "description": "Отправляйся на Дикий Запад, исследуй открытый мир и проживи историю бандита Артура Моргана.",
+        "price": 100,
+        "img": "./images/Red Dead Redemption 2.jpg"
+    },
+    {
+        "id": "7",
+        "title": "Stardew Valley",
+        "vendor_code": "",
+        "description": "Восстанови старую ферму, выращивай урожай, рыбачь и знакомься с жителями небольшого городка.",
+        "price": 100,
+        "img": "./images/Stardew Valley.jpg"
+    },
+    {
+        "id": "8",
+        "title": "Grounded",
+        "vendor_code": "",
+        "description": "Выживай во дворе, став размером с муравья: строй убежище, собирай ресурсы и остерегайся насекомых.",
+        "price": 100,
+        "img": "./images/Grounded.jpg"
+    },
+    {
+        "id": "9",
+        "title": "Mewgenics",
+        "vendor_code": "",
+        "description": "Собирай команду необычных котов, развивай их способности и побеждай врагов в пошаговых сражениях.",
+        "price": 100,
+        "img": "./images/Mewgenics.jpg"
+    },
+    {
+        "id": "10",
+        "title": "Among Us",
+        "vendor_code": "",
+        "description": "Выполняй задания вместе с экипажем и вычисляй предателя — или сам попробуй всех перехитрить.",
+        "price": 100,
+        "img": "./images/Among Us.jpg"
+    },
+    {
+        "id": "11",
+        "title": "Is This Seat Taken?",
+        "vendor_code": "",
+        "description": "Рассаживай привередливых персонажей так, чтобы учесть пожелания каждого и найти место для всех.",
+        "price": 100,
+        "img": "./images/Is This Seat Taken.jpg"
+    },
+    {
+        "id": "12",
+        "title": "The Farmer Was Replaced",
+        "vendor_code": "",
+        "description": "Программируй дрона, автоматизируй работу на ферме и совершенствуй код ради богатого урожая.",
+        "price": 100,
+        "img": "./images/The Farmer Was Replaced.jpg"
+    },
+    {
+        "id": "13",
+        "title": "Solo Leveling: ARISE OVERDRIVE",
+        "vendor_code": "",
+        "description": "Сражайся с монстрами, развивай способности героя и покоряй опасные подземелья в мире Solo Leveling.",
+        "price": 100,
+        "img": "./images/Solo Leveling.jpg"
+    },
+    {
+        "id": "14",
+        "title": "PEAK",
+        "vendor_code": "",
+        "description": "Покоряй гору вместе с друзьями: ищи безопасный путь, экономь силы и помогай товарищам добраться до вершины.",
+        "price": 100,
+        "img": "./images/PEAK.jpg"
+    },
+    {
+        "id": "15",
+        "title": "Geometry Dash",
+        "vendor_code": "",
+        "description": "Прыгай через препятствия в ритм музыки и тренируй реакцию на ярких и непростых уровнях.",
+        "price": 100,
+        "img": "./images/Geometry Dash.jpg"
+    },
+    {
+        "id": "16",
+        "title": "ReStory: Chill Electronics Repairs",
+        "vendor_code": "",
+        "description": "Ремонтируй старую электронику, управляй небольшой мастерской и узнавай истории её посетителей.",
+        "price": 100,
+        "img": "./images/ReStory.jpg"
+    }
+]
